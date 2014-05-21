@@ -43,3 +43,8 @@ The checks can be skipped with the `SKIP_CHECKS` environment variable (don't do 
 #### Conclusion
 
 After a couple of seconds the gem should be available for installation via the `gem` command line tool.
+
+### Important considerations
+
+- Always release the gems without dependencies first and proceed in this order up to CocoaPods.
+- Always update each dependency requirement with a dedicated commit on CocoaPods.
