@@ -8,7 +8,7 @@ To release a gem the following actions must me performed:
 - Bump the version of the gem (which should be in a dedicated file)
 - Update the changelog
 
-Note: The optimistic requirement in the CocoaPods gemspec should be updated as soon as the version of a GEM changes. This is done to ensure that the head of the Gem can be used for the development of CocoaPods without complications.
+_Note: The optimistic requirement in the CocoaPods gemspec should be updated as soon as the version of any of its dependency changes. This is done to ensure that the head of the Gem can be used for the development of CocoaPods without complications._
 
 ### Release
 
