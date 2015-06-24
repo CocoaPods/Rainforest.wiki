@@ -2,7 +2,7 @@
 
 ### Preparation
 
-To release a gem the following actions must me performed:
+To release a gem the following actions must be performed:
 
 - Ensure that the local checkout of Rainforest is in a clean state
 - Bump the version of the gem (which should be in a dedicated file)
